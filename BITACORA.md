@@ -423,3 +423,7 @@
 ## 2026-12-27 (Vinagre de manzana)
 - Se agregó en `orden-de-los-alimentos.html` y en su nota la observación de Carmen sobre
   el vinagre de manzana: cómo actúa, cómo tomarlo y que sólo tiene sentido antes de comer.
+
+## 2026-12-27 (Descanso)
+- Nuevo planeta Descanso dentro de Cuidados (`descanso.html`), con la lista de Carmen:
+  cenar temprano y dormir a la misma hora. También su nota en el cerebro.
