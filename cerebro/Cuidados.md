@@ -36,5 +36,9 @@ Salud metabólica significa:
 - Buena tonificación muscular.
 - Buenos niveles de presión arterial.
 
+## Ramas
+
+- [[Descanso]]
+
 ---
 [Ver en la página web](https://mcpz-math.github.io/mi-universo/cuidados.html)
