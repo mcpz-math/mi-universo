@@ -14,6 +14,8 @@ Parte de: [[Rangos y síntomas]]
 - **Segunda medición:** justo antes de comer.
 - **Tercera medición:** dos horas después de haber dado el primer bocado.
 
+La segunda y la tercera medición se hacen en la comida más importante del día.
+
 Esto se hará el primer mes.
 
 ---
