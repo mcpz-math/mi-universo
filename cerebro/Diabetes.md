@@ -12,6 +12,7 @@ Muy pronto voy a llenar este espacio con información y notas sobre diabetes.
 - [[Remisión de la diabetes]]
 - [[Cuidados]]
 - [[Medicamentos]]
+- [[Fenómeno del alba]]
 
 ## Conexiones
 

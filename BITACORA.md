@@ -377,3 +377,8 @@
 - Carmen agregó que la segunda y la tercera medición se hacen en la comida más importante.
 - Carmen explicó para qué se mide: ver cómo responde el cuerpo a la glucosa al comer
   (resistencia a la insulina), comparando antes de comer y dos horas después.
+
+## 2026-12-27 (Fenómeno del alba en Diabetes)
+- Carmen pidió un planeta "Fenómeno del alba" en Diabetes. Se agregó a los mapas de
+  `diabetes.html` y `salud.html`, con su página `fenomeno-del-alba.html` (con la
+  etiqueta "Próximamente") y su nota en el cerebro.
