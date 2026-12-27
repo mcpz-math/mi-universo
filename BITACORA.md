@@ -405,3 +405,8 @@
 - Carmen indicó el orden para comer los alimentos: proteína, vegetales y grasas
   saludables. Se creó `orden-de-los-alimentos.html`, con su planeta en Nutrición y su
   nota en el cerebro.
+
+## 2026-12-27 (Grasas saludables)
+- Carmen revisó y aprobó el contenido de `grasas-saludables.html`: por qué se necesitan,
+  tabla de las saludables, las que hay que limitar y evitar, y cómo usarlas. Fuentes: OMS,
+  Asociación Americana de la Diabetes y MedlinePlus. Se actualizó su nota en el cerebro.
