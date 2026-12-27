@@ -26,6 +26,7 @@ Parte de: [[Nutrición]]
 - Dátil.
 - Jarabe de maíz.
 - Jarabe de agave.
+- Aspartame.
 
 ## Grasas
 
