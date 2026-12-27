@@ -64,5 +64,9 @@ Suele dar síntomas cuando pasa de 180 a 200 mg/dl.
 
 *Consulta: 27 de diciembre de 2026. Esta información no sustituye la indicación del médico.*
 
+## Ramas
+
+- [[Medición de glucosa]]
+
 ---
 [Ver en la página web](https://mcpz-math.github.io/mi-universo/rangos-sintomas.html)

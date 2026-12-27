@@ -366,3 +366,8 @@
   final y sin la etiqueta "Próximamente". Se actualizó la nota del cerebro.
 - Se agregó en Rangos y síntomas un aviso general: con algunos medicamentos (como
   dapagliflozina y empagliflozina) puede haber cetoacidosis con glucosa normal.
+
+## 2026-12-27 (Medición de glucosa)
+- Carmen pidió un planeta "Medición de glucosa" en Rangos y síntomas. Se agregó el mapa
+  al inicio de `rangos-sintomas.html` y la página `medicion-glucosa.html`, con la
+  etiqueta "Próximamente" y un enlace a Cuidados, donde ya está cómo medir la glucosa.

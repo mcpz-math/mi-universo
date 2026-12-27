@@ -382,3 +382,8 @@ a{ color: var(--gold); }
 .tabla-rangos ~ ul a{
   color: var(--gold);
 }
+
+/* Enlaces dentro del texto de una página */
+.topic-body p a{
+  color: var(--gold);
+}
