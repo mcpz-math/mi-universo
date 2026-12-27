@@ -395,3 +395,8 @@
 - Carmen compartió por qué es importante la proteína, cómo calcular la cantidad con el
   peso ideal (2 g por kg) y qué hacer en caso de enfermedad renal. Se agregó a
   `proteinas.html` y a la nota del cerebro, y se quitó "Próximamente".
+
+## 2026-12-27 (Endulzantes)
+- Carmen indicó que el aspartame no se debe consumir (se agregó a
+  `alimentos-a-evitar.html`) y que la alulosa y el fruto del monje sí. Para éstos se creó
+  `endulzantes-permitidos.html`, con su planeta en Nutrición y su nota en el cerebro.
