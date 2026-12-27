@@ -353,3 +353,8 @@
   `alimentos-poderosos.html` con un resumen propio y el crédito a la guía de Be Welly
   (el PDF es material con derechos, así que no se copió completo ni se subió al
   repositorio), y su planeta en el mapa. El cerebro tiene la nota nueva.
+
+## 2026-12-27 (Diabetes unida con Nutrición)
+- Carmen pidió unir Diabetes con Nutrición. La línea está en los mapas de
+  `diabetes.html`, `salud.html` y `nutricion.html`, y en "Conexiones" de las dos notas
+  del cerebro. La conexión entre Remisión y Nutrición se conserva.

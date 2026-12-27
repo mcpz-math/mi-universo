@@ -13,5 +13,9 @@ Muy pronto voy a llenar este espacio con información y notas sobre diabetes.
 - [[Cuidados]]
 - [[Medicamentos]]
 
+## Conexiones
+
+- [[Nutrición]]
+
 ---
 [Ver en la página web](https://mcpz-math.github.io/mi-universo/diabetes.html)
