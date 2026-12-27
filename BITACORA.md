@@ -390,3 +390,8 @@
   `alimentos-a-evitar.html`, ordenada por grupos, con su planeta en el mapa de Nutrición
   y su nota en el cerebro. Se añadió la excepción de la glucosa baja, para que no
   contradiga lo que dice Rangos y síntomas.
+
+## 2026-12-27 (Proteínas en Nutrición)
+- Carmen compartió por qué es importante la proteína, cómo calcular la cantidad con el
+  peso ideal (2 g por kg) y qué hacer en caso de enfermedad renal. Se agregó a
+  `proteinas.html` y a la nota del cerebro, y se quitó "Próximamente".
