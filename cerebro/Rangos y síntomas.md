@@ -51,6 +51,8 @@ Suele dar síntomas cuando pasa de 180 a 200 mg/dl.
 
 **Ir a urgencias o llamar al 911** si se mantiene muy alta (más de 240 mg/dl) y hay vómito, dolor abdominal, falta de aire, aliento con olor a fruta o confusión.
 
+**Aviso:** con algunos medicamentos para la diabetes, como la dapagliflozina y la empagliflozina, puede haber cetoacidosis aunque la glucosa salga normal. Quien los toma debe buscar atención de inmediato si tiene esos síntomas, sin importar el número del medidor.
+
 ## Fuentes
 
 - [Diagnóstico (Asociación Americana de la Diabetes)](https://diabetes.org/espanol/diagnostico)
@@ -58,6 +60,7 @@ Suele dar síntomas cuando pasa de 180 a 200 mg/dl.
 - [Manejo del azúcar en la sangre (CDC)](https://www.cdc.gov/diabetes/es/treatment/manejo-de-los-niveles-de-azucar-en-la-sangre.html)
 - [Azúcar baja en la sangre (CDC)](https://www.cdc.gov/diabetes/es/about/acerca-de-los-niveles-bajos-de-azucar-en-la-sangre-hipoglucemia.html)
 - [Glucosa alta: síntomas y causas (Mayo Clinic)](https://www.mayoclinic.org/es/diseases-conditions/hyperglycemia/symptoms-causes/syc-20373631)
+- [Ficha técnica de la dapagliflozina (Agencia Europea de Medicamentos)](https://www.ema.europa.eu/es/documents/product-information/forxiga-epar-product-information_es.pdf)
 
 *Consulta: 27 de diciembre de 2026. Esta información no sustituye la indicación del médico.*
 

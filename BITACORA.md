@@ -364,3 +364,5 @@
   los CDC, la Asociación Americana de la Diabetes y Mayo Clinic; ella revisó el borrador
   y pidió publicarlo. Está en `rangos-sintomas.html`, con una tabla, las fuentes al
   final y sin la etiqueta "Próximamente". Se actualizó la nota del cerebro.
+- Se agregó en Rangos y síntomas un aviso general: con algunos medicamentos (como
+  dapagliflozina y empagliflozina) puede haber cetoacidosis con glucosa normal.
