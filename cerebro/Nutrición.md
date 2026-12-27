@@ -13,6 +13,7 @@ Muy pronto voy a llenar este espacio con lo que voy aprendiendo sobre nutrición
 - [[Proteínas]]
 - [[Grasas saludables]]
 - [[Alimentos poderosos]]
+- [[Alimentos que no debemos consumir]]
 - [Guía de reemplazos](https://drive.google.com/file/d/1XfcQKbcdPjPm20aGybUY1SB2gbavm5Zj/view?usp=sharing)
 
 ## Conexiones

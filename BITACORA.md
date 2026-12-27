@@ -384,3 +384,9 @@
   etiqueta "Próximamente") y su nota en el cerebro.
 - Carmen pidió un borrador, lo revisó y pidió publicarlo. Se llenó la página con datos de
   Mayo Clinic y Cleveland Clinic (fuentes al final) y se quitó "Próximamente".
+
+## 2026-12-27 (Alimentos que no debemos consumir)
+- Carmen compartió la lista de alimentos que no debemos consumir. Se creó
+  `alimentos-a-evitar.html`, ordenada por grupos, con su planeta en el mapa de Nutrición
+  y su nota en el cerebro. Se añadió la excepción de la glucosa baja, para que no
+  contradiga lo que dice Rangos y síntomas.
