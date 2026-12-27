@@ -441,3 +441,7 @@
 ## 2026-12-27 (Ejercicio)
 - Nuevo planeta Ejercicio dentro de Cuidados (`ejercicio.html`, «Próximamente») y su nota
   en el cerebro. Falta que Carmen comparta el contenido.
+
+## 2026-12-27 (Ejercicio: primeras notas)
+- Primeras notas de Carmen en `ejercicio.html` y en el cerebro: moverse de 10 a 15 minutos
+  después de comer, todos los días, y hacer sentadillas cada hora.
