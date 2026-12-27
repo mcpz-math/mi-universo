@@ -5,7 +5,7 @@ Parte de: [[Nutrición]]
 En cada comida, los alimentos se comen en este orden:
 
 1.  Proteína.
-2.  Vegetales.
+2.  Vegetales (aquí vienen los carbohidratos).
 3.  Grasas saludables.
 
 ---
