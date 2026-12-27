@@ -355,3 +355,30 @@ a{ color: var(--gold); }
   fill: var(--c-qigong);
   letter-spacing: .08em;
 }
+
+/* ---------- Tabla de rangos (Rangos y síntomas) ---------- */
+.tabla-rangos{
+  overflow-x: auto;
+  margin: 1rem 0 1.5rem;
+}
+
+.tabla-rangos table{
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-rangos th,
+.tabla-rangos td{
+  padding: .6rem .7rem;
+  border: 1px solid rgba(242, 193, 78, .35);
+  text-align: left;
+}
+
+.tabla-rangos th{
+  color: var(--gold);
+  font-family: 'Outfit', sans-serif;
+}
+
+.tabla-rangos ~ ul a{
+  color: var(--gold);
+}
