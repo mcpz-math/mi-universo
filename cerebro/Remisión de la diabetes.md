@@ -2,9 +2,22 @@ Parte de: [[Diabetes]]
 
 # 🔄 Remisión de la diabetes
 
-*Próximamente*
+## ¿Qué es la remisión?
 
-Muy pronto voy a llenar este espacio con lo que voy aprendiendo sobre la remisión de la diabetes.
+La remisión de la diabetes es mantener números normales de glucosa sin el uso de medicamentos.
+
+## ¿Cómo se consigue?
+
+Para conseguirla debemos hacer uso de herramientas como:
+
+- La alimentación.
+- El manejo correcto del estrés.
+- El ejercicio.
+- La buena calidad del sueño.
+
+## ¿Cómo se mantiene?
+
+Para seguir en remisión deben cuidarse las mismas herramientas.
 
 ---
 [Ver en la página web](https://mcpz-math.github.io/mi-universo/remision.html)

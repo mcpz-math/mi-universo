@@ -323,3 +323,11 @@
   (Auto pull interval = 10 min, Pull on startup encendido, Auto commit-and-sync = 0).
 - Acordamos que Carmen sigue mandando su contenido por el chat; Obsidian es para
   leer y ver el mapa (no escribir ahí, porque las notas se vuelven a generar).
+
+## 2026-12-27 (Remisión de la diabetes)
+- Carmen compartió qué es la remisión, con qué herramientas se consigue (alimentación,
+  manejo del estrés, ejercicio y buena calidad del sueño) y cómo se mantiene. Se agregó
+  a `remision.html` y se quitó la etiqueta "Próximamente" de esa página.
+- Se actualizó la nota "Remisión de la diabetes" del cerebro. Se escribió a mano con el
+  mismo formato, porque en esta computadora no están Python ni pandoc para correr
+  `herramientas/crear_cerebro.py`.
