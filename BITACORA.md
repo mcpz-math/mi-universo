@@ -331,3 +331,6 @@
 - Se actualizó la nota "Remisión de la diabetes" del cerebro. Se escribió a mano con el
   mismo formato, porque en esta computadora no están Python ni pandoc para correr
   `herramientas/crear_cerebro.py`.
+- Carmen pidió agregar cómo se sabe que hay remisión: hemoglobina glucosilada por debajo
+  de 6.5 % al menos tres meses después de dejar los medicamentos. Se agregó a la página y
+  a la nota del cerebro.
