@@ -400,3 +400,8 @@
 - Carmen indicó que el aspartame no se debe consumir (se agregó a
   `alimentos-a-evitar.html`) y que la alulosa y el fruto del monje sí. Para éstos se creó
   `endulzantes-permitidos.html`, con su planeta en Nutrición y su nota en el cerebro.
+
+## 2026-12-27 (Orden de los alimentos)
+- Carmen indicó el orden para comer los alimentos: proteína, vegetales y grasas
+  saludables. Se creó `orden-de-los-alimentos.html`, con su planeta en Nutrición y su
+  nota en el cerebro.

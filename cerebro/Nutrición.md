@@ -15,6 +15,7 @@ Muy pronto voy a llenar este espacio con lo que voy aprendiendo sobre nutrición
 - [[Alimentos poderosos]]
 - [[Alimentos que no debemos consumir]]
 - [[Endulzantes permitidos]]
+- [[Orden de los alimentos]]
 - [Guía de reemplazos](https://drive.google.com/file/d/1XfcQKbcdPjPm20aGybUY1SB2gbavm5Zj/view?usp=sharing)
 
 ## Conexiones
