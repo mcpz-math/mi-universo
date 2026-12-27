@@ -347,3 +347,9 @@
 - Carmen pidió un planeta "Guía de reemplazos" en Nutrición. Abre en otra pestaña su
   archivo de Google Drive (el archivo no se copió al repositorio; quién puede verlo se
   decide en Drive). En el cerebro, la nota Nutrición tiene el mismo enlace.
+
+## 2026-12-27 (Alimentos poderosos en Nutrición)
+- Carmen pidió agregar "Alimentos poderosos" en Nutrición. Se creó
+  `alimentos-poderosos.html` con un resumen propio y el crédito a la guía de Be Welly
+  (el PDF es material con derechos, así que no se copió completo ni se subió al
+  repositorio), y su planeta en el mapa. El cerebro tiene la nota nueva.
