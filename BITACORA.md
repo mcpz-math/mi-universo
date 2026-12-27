@@ -374,3 +374,4 @@
 - Carmen compartió los pasos para medir la glucosa y las tres mediciones del primer mes.
   Se agregaron a `medicion-glucosa.html` y se quitaron la etiqueta "Próximamente" y el
   enlace a Cuidados, porque ahí la segunda medición es distinta (después de comer).
+- Carmen agregó que la segunda y la tercera medición se hacen en la comida más importante.
