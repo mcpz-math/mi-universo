@@ -431,3 +431,9 @@
 ## 2026-12-27 (Descanso: dormir poco)
 - Se agregó en `descanso.html` y en su nota lo que provoca dormir poco: resistencia a la
   insulina, inflamación en los órganos y estrés.
+
+## 2026-12-27 (Bebidas)
+- Nuevo planeta Bebidas dentro de Cuidados (`bebidas.html`): agua natural, té y café;
+  evitar el alcohol; tomar agua al despertar y cuánta. El cálculo de Carmen (350 ml por el
+  peso ideal, entre 10) da la cantidad de todo el día; para saber la de cada hora se divide
+  entre las horas despiertos.
