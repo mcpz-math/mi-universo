@@ -410,3 +410,7 @@
 - Carmen revisó y aprobó el contenido de `grasas-saludables.html`: por qué se necesitan,
   tabla de las saludables, las que hay que limitar y evitar, y cómo usarlas. Fuentes: OMS,
   Asociación Americana de la Diabetes y MedlinePlus. Se actualizó su nota en el cerebro.
+
+## 2026-12-27 (Orden de los alimentos: aclaración)
+- Carmen aclaró que los carbohidratos vienen con los vegetales; se anotó en ese renglón
+  de la página y de la nota.
