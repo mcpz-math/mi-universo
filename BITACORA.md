@@ -414,3 +414,8 @@
 ## 2026-12-27 (Orden de los alimentos: aclaración)
 - Carmen aclaró que los carbohidratos vienen con los vegetales; se anotó en ese renglón
   de la página y de la nota.
+
+## 2026-12-27 (Cuidados: mediciones)
+- Se corrigió `cuidados.html` para que coincida con Medición de glucosa: la segunda
+  medición es justo antes de comer y la tercera, dos horas después del primer bocado.
+  Carmen pidió conservar el límite de 30 mg/dl; ahora compara la tercera con la segunda.

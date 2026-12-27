@@ -7,10 +7,10 @@ Parte de: [[Diabetes]]
 Mínimo hay que hacer tres mediciones:
 
 1.  **La medición basal.**
-2.  **La segunda**, a la hora de haber comido.
-3.  **La tercera**, dos horas después.
+2.  **La segunda**, justo antes de comer.
+3.  **La tercera**, dos horas después de haber dado el primer bocado.
 
-La idea es comparar respecto a la medición basal. Lo que deberíamos esperar es que en la segunda medición no suba más de 30 mg/dl. A las dos horas tendría que llegar a un número parecido al que teníamos en la medición basal.
+La idea es comparar la tercera medición con la segunda. Lo que deberíamos esperar es que la glucosa no suba más de 30 mg/dl; lo ideal es que, a las dos horas, llegue a un número parecido al que teníamos antes de comer.
 
 ## ¿De dónde viene la energía de mi cuerpo?
 
