@@ -40,6 +40,7 @@ Salud metabólica significa:
 
 - [[Descanso]]
 - [[Bebidas]]
+- [[Ejercicio]]
 
 ---
 [Ver en la página web](https://mcpz-math.github.io/mi-universo/cuidados.html)

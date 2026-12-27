@@ -437,3 +437,7 @@
   evitar el alcohol; tomar agua al despertar y cuánta. El cálculo de Carmen (350 ml por el
   peso ideal, entre 10) da la cantidad de todo el día; para saber la de cada hora se divide
   entre las horas despiertos.
+
+## 2026-12-27 (Ejercicio)
+- Nuevo planeta Ejercicio dentro de Cuidados (`ejercicio.html`, «Próximamente») y su nota
+  en el cerebro. Falta que Carmen comparta el contenido.
