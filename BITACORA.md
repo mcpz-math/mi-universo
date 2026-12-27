@@ -358,3 +358,9 @@
 - Carmen pidió unir Diabetes con Nutrición. La línea está en los mapas de
   `diabetes.html`, `salud.html` y `nutricion.html`, y en "Conexiones" de las dos notas
   del cerebro. La conexión entre Remisión y Nutrición se conserva.
+
+## 2026-12-27 (Rangos y síntomas)
+- Carmen pidió buscar en internet los rangos de glucosa y los síntomas. Se consultaron
+  los CDC, la Asociación Americana de la Diabetes y Mayo Clinic; ella revisó el borrador
+  y pidió publicarlo. Está en `rangos-sintomas.html`, con una tabla, las fuentes al
+  final y sin la etiqueta "Próximamente". Se actualizó la nota del cerebro.
