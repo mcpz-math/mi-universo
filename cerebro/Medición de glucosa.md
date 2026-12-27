@@ -18,5 +18,13 @@ La segunda y la tercera medición se hacen en la comida más importante del día
 
 Esto se hará el primer mes.
 
+## ¿Qué queremos entender?
+
+Cómo se comporta el cuerpo con la glucosa cuando comemos. Para eso se compara la tercera medición con la segunda.
+
+Lo ideal es que, dos horas después, la glucosa sea parecida a la que teníamos antes de comer. Si queda mucho más alta, puede ser una señal de **resistencia a la insulina**: el cuerpo no responde bien a la insulina y a la glucosa le cuesta más trabajo salir de la sangre.
+
+La medición en casa da una pista; el médico es quien lo confirma.
+
 ---
 [Ver en la página web](https://mcpz-math.github.io/mi-universo/medicion-glucosa.html)
