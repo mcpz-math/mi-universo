@@ -36,6 +36,7 @@ def cuerpo_markdown(html, imagenes):
     if not m:
         m = re.search(r'<header class="site-header wrap">.*?</h1>(.*?)</header>', html, re.S)
     parte = m.group(1)
+    parte = parte.replace("<h2>Se conecta con</h2>", "")  # va en "Conexiones"
     # Los mapas (SVG) se representan con los enlaces de la nota.
     parte = re.sub(r'<figure class="(tree|orbit)-figure">.*?</figure>', "", parte, flags=re.S)
     # La lámina dibujada a mano sólo se puede ver en la página web.
@@ -97,9 +98,20 @@ def main():
         cuerpo = cuerpo_markdown(d["html"], imagenes)
         if cuerpo:
             lineas.append(cuerpo + "\n")
-        if hijos[k]:
+        # Ramas que abren un archivo de fuera del sitio (por ejemplo, de Drive).
+        externos = re.findall(r'class="branch-node externo" href="([^"]+)".*?</a>\s*<text[^>]*>([^<]+)</text>',
+                              d["html"], re.S)
+        if hijos[k] or externos:
             lineas.append("## Ramas\n")
             lineas += [f"- [[{datos[h]['nombre']}]]" for h in hijos[k]]
+            lineas += [f"- [{n}]({u})" for u, n in externos]
+            lineas.append("")
+        # Conexiones entre páginas de distintas ramas (las que pidió Carmen):
+        # en el mapa, su enlace lleva la clase "conexion".
+        conexiones = re.findall(r'class="branch-node conexion" href="([^"]+)"', d["html"])
+        if conexiones:
+            lineas.append("## Conexiones\n")
+            lineas += [f"- [[{datos[c]['nombre']}]]" for c in conexiones]
             lineas.append("")
         lineas.append(f"---\n[Ver en la página web]({SITIO}{'' if k == 'index.html' else k})\n")
         (CEREBRO / f"{d['nombre']}.md").write_text("\n".join(lineas), encoding="utf-8")

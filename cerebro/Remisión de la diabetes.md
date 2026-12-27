@@ -23,5 +23,9 @@ Para conseguirla debemos hacer uso de herramientas como:
 
 Para seguir en remisión deben cuidarse las mismas herramientas.
 
+## Conexiones
+
+- [[Nutrición]]
+
 ---
 [Ver en la página web](https://mcpz-math.github.io/mi-universo/remision.html)

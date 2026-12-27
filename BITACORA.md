@@ -334,3 +334,16 @@
 - Carmen pidió agregar cómo se sabe que hay remisión: hemoglobina glucosilada por debajo
   de 6.5 % al menos tres meses después de dejar los medicamentos. Se agregó a la página y
   a la nota del cerebro.
+
+## 2026-12-27 (conexión entre Remisión de la diabetes y Nutrición)
+- Carmen pidió conectar Remisión de la diabetes con Nutrición. La línea se ve en los
+  mapas de `salud.html`, `nutricion.html` y `remision.html`, y cada planeta abre la otra
+  página.
+- En el cerebro, las dos notas se enlazan en una sección "Conexiones". Se agregó esa
+  sección a `herramientas/crear_cerebro.py` (enlaces con la clase `conexion`); falta
+  probarlo, porque en esta computadora no hay Python.
+
+## 2026-12-27 (Guía de reemplazos en Nutrición)
+- Carmen pidió un planeta "Guía de reemplazos" en Nutrición. Abre en otra pestaña su
+  archivo de Google Drive (el archivo no se copió al repositorio; quién puede verlo se
+  decide en Drive). En el cerebro, la nota Nutrición tiene el mismo enlace.
