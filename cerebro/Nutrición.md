@@ -12,6 +12,11 @@ Muy pronto voy a llenar este espacio con lo que voy aprendiendo sobre nutrición
 - [[Carbohidratos]]
 - [[Proteínas]]
 - [[Grasas saludables]]
+- [Guía de reemplazos](https://drive.google.com/file/d/1XfcQKbcdPjPm20aGybUY1SB2gbavm5Zj/view?usp=sharing)
+
+## Conexiones
+
+- [[Remisión de la diabetes]]
 
 ---
 [Ver en la página web](https://mcpz-math.github.io/mi-universo/nutricion.html)
