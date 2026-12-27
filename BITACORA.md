@@ -419,3 +419,7 @@
 - Se corrigió `cuidados.html` para que coincida con Medición de glucosa: la segunda
   medición es justo antes de comer y la tercera, dos horas después del primer bocado.
   Carmen pidió conservar el límite de 30 mg/dl; ahora compara la tercera con la segunda.
+
+## 2026-12-27 (Vinagre de manzana)
+- Se agregó en `orden-de-los-alimentos.html` y en su nota la observación de Carmen sobre
+  el vinagre de manzana: cómo actúa, cómo tomarlo y que sólo tiene sentido antes de comer.
