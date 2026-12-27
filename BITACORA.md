@@ -371,3 +371,6 @@
 - Carmen pidió un planeta "Medición de glucosa" en Rangos y síntomas. Se agregó el mapa
   al inicio de `rangos-sintomas.html` y la página `medicion-glucosa.html`, con la
   etiqueta "Próximamente" y un enlace a Cuidados, donde ya está cómo medir la glucosa.
+- Carmen compartió los pasos para medir la glucosa y las tres mediciones del primer mes.
+  Se agregaron a `medicion-glucosa.html` y se quitaron la etiqueta "Próximamente" y el
+  enlace a Cuidados, porque ahí la segunda medición es distinta (después de comer).
