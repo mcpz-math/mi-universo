@@ -2,11 +2,19 @@ Parte de: [[Rangos y síntomas]]
 
 # 📏 Medición de glucosa
 
-*Próximamente*
+## Pasos para medir
 
-Muy pronto voy a llenar este espacio con lo que voy aprendiendo sobre la medición de glucosa.
+1.  Lavar las manos con agua y jabón, y secarlas bien.
+2.  Picar en la parte lateral del dedo.
+3.  Observar que la tira reactiva se llene bien.
 
-Las tres mediciones del día ya están explicadas en [Cuidados: ¿Cómo mido mi glucosa?](https://mcpz-math.github.io/mi-universo/cuidados.html)
+## Cuándo medir
+
+- **Primera medición:** en ayuno, de preferencia antes de levantarse.
+- **Segunda medición:** justo antes de comer.
+- **Tercera medición:** dos horas después de haber dado el primer bocado.
+
+Esto se hará el primer mes.
 
 ---
 [Ver en la página web](https://mcpz-math.github.io/mi-universo/medicion-glucosa.html)
