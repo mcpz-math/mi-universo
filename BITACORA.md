@@ -427,3 +427,7 @@
 ## 2026-12-27 (Descanso)
 - Nuevo planeta Descanso dentro de Cuidados (`descanso.html`), con la lista de Carmen:
   cenar temprano y dormir a la misma hora. También su nota en el cerebro.
+
+## 2026-12-27 (Descanso: dormir poco)
+- Se agregó en `descanso.html` y en su nota lo que provoca dormir poco: resistencia a la
+  insulina, inflamación en los órganos y estrés.
