@@ -382,3 +382,5 @@
 - Carmen pidió un planeta "Fenómeno del alba" en Diabetes. Se agregó a los mapas de
   `diabetes.html` y `salud.html`, con su página `fenomeno-del-alba.html` (con la
   etiqueta "Próximamente") y su nota en el cerebro.
+- Carmen pidió un borrador, lo revisó y pidió publicarlo. Se llenó la página con datos de
+  Mayo Clinic y Cleveland Clinic (fuentes al final) y se quitó "Próximamente".
